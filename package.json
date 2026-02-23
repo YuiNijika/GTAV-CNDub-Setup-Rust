@@ -1,0 +1,35 @@
+{
+	"name": "gtav-cndub-setup",
+	"private": true,
+	"version": "0.1.0",
+	"type": "module",
+	"scripts": {
+		"yui": "tauri dev",
+		"yui:build": "tauri build",
+		"dev": "vite",
+		"build": "vue-tsc --noEmit && vite build",
+		"preview": "vite preview",
+		"tauri": "tauri"
+	},
+	"dependencies": {
+		"@nuxt/ui": "^4.4.0",
+		"@tauri-apps/api": "^2",
+		"@tauri-apps/plugin-opener": "^2",
+		"node22": "^1.0.0",
+		"tailwindcss": "^4.1.18",
+		"vue": "^3.5.13",
+		"vue-router": "^5.0.2"
+	},
+	"devDependencies": {
+		"@tauri-apps/cli": "^2",
+		"@types/node": "^25.3.0",
+		"@vitejs/plugin-vue": "^5.2.1",
+		"typescript": "~5.6.2",
+		"unplugin-auto-import": "^21.0.0",
+		"unplugin-vue-components": "^31.0.0",
+		"unplugin-vue-router": "^0.19.2",
+		"vite": "^6.0.3",
+		"vite-plugin-vue-devtools": "^8.0.6",
+		"vue-tsc": "^2.1.10"
+	}
+}
